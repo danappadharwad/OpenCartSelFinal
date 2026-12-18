@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-18T19:03:48 IST" name="Suite" finished-at="2026-12-18T19:04:43 IST" duration-ms="55050">
+    <groups>
+    </groups>
+    <test started-at="2026-12-18T19:03:48 IST" name="ChromeTest" finished-at="2026-12-18T19:04:41 IST" duration-ms="52694">
+      <class name="testCases.TC_002_LoginDDT">
+        <test-method is-config="true" signature="openApp(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_002_LoginDDT@77825085]" started-at="2026-12-18T19:04:19 IST" name="openApp" finished-at="2026-12-18T19:04:24 IST" duration-ms="4056" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApp -->
+        <test-method signature="customerLogin(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_002_LoginDDT@77825085]" started-at="2026-12-18T19:04:24 IST" name="customerLogin" data-provider="dp" finished-at="2026-12-18T19:04:28 IST" duration-ms="4658" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[frtghhhj]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[rggtty]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- customerLogin -->
+        <test-method signature="customerLogin(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_002_LoginDDT@77825085]" started-at="2026-12-18T19:04:28 IST" name="customerLogin" data-provider="dp" finished-at="2026-12-18T19:04:33 IST" duration-ms="4840" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[gthjk]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[utded]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- customerLogin -->
+        <test-method signature="customerLogin(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_002_LoginDDT@77825085]" started-at="2026-12-18T19:04:33 IST" name="customerLogin" data-provider="dp" finished-at="2026-12-18T19:04:40 IST" duration-ms="6941" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[dasnny@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[danny@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- customerLogin -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TC_002_LoginDDT@77825085]" started-at="2026-12-18T19:04:40 IST" name="teardown" finished-at="2026-12-18T19:04:41 IST" duration-ms="529" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.TC_002_LoginDDT -->
+      <class name="testCases.TC_001_CustomerRegistration">
+        <test-method is-config="true" signature="openApp(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_001_CustomerRegistration@5a18cd76]" started-at="2026-12-18T19:03:48 IST" name="openApp" finished-at="2026-12-18T19:03:57 IST" duration-ms="9235" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApp -->
+        <test-method signature="customerRegistration()[pri:0, instance:testCases.TC_001_CustomerRegistration@5a18cd76]" started-at="2026-12-18T19:03:57 IST" name="customerRegistration" finished-at="2026-12-18T19:04:08 IST" duration-ms="11008" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- customerRegistration -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TC_001_CustomerRegistration@5a18cd76]" started-at="2026-12-18T19:04:08 IST" name="teardown" finished-at="2026-12-18T19:04:09 IST" duration-ms="207" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.TC_001_CustomerRegistration -->
+      <class name="testCases.TC_002_Login">
+        <test-method is-config="true" signature="openApp(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_002_Login@5143c662]" started-at="2026-12-18T19:04:09 IST" name="openApp" finished-at="2026-12-18T19:04:13 IST" duration-ms="3901" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApp -->
+        <test-method signature="customerLogin()[pri:0, instance:testCases.TC_002_Login@5143c662]" started-at="2026-12-18T19:04:13 IST" name="customerLogin" finished-at="2026-12-18T19:04:18 IST" duration-ms="5131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- customerLogin -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TC_002_Login@5143c662]" started-at="2026-12-18T19:04:18 IST" name="teardown" finished-at="2026-12-18T19:04:19 IST" duration-ms="1831" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.TC_002_Login -->
+    </test> <!-- ChromeTest -->
+    <test started-at="2026-12-18T19:03:48 IST" name="EdgeTest" finished-at="2026-12-18T19:04:43 IST" duration-ms="55050">
+      <class name="testCases.TC_002_LoginDDT">
+        <test-method is-config="true" signature="openApp(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_002_LoginDDT@17aad511]" started-at="2026-12-18T19:04:18 IST" name="openApp" finished-at="2026-12-18T19:04:22 IST" duration-ms="3955" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApp -->
+        <test-method signature="customerLogin(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_002_LoginDDT@17aad511]" started-at="2026-12-18T19:04:22 IST" name="customerLogin" data-provider="dp" finished-at="2026-12-18T19:04:25 IST" duration-ms="2171" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[frtghhhj]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[rggtty]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- customerLogin -->
+        <test-method signature="customerLogin(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_002_LoginDDT@17aad511]" started-at="2026-12-18T19:04:25 IST" name="customerLogin" data-provider="dp" finished-at="2026-12-18T19:04:31 IST" duration-ms="6451" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[gthjk]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[utded]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- customerLogin -->
+        <test-method signature="customerLogin(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_002_LoginDDT@17aad511]" started-at="2026-12-18T19:04:31 IST" name="customerLogin" data-provider="dp" finished-at="2026-12-18T19:04:36 IST" duration-ms="4653" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[dasnny@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[danny@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- customerLogin -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TC_002_LoginDDT@17aad511]" started-at="2026-12-18T19:04:36 IST" name="teardown" finished-at="2026-12-18T19:04:43 IST" duration-ms="7277" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.TC_002_LoginDDT -->
+      <class name="testCases.TC_001_CustomerRegistration">
+        <test-method is-config="true" signature="openApp(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_001_CustomerRegistration@2445445a]" started-at="2026-12-18T19:03:48 IST" name="openApp" finished-at="2026-12-18T19:03:54 IST" duration-ms="5688" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApp -->
+        <test-method signature="customerRegistration()[pri:0, instance:testCases.TC_001_CustomerRegistration@2445445a]" started-at="2026-12-18T19:03:54 IST" name="customerRegistration" finished-at="2026-12-18T19:04:07 IST" duration-ms="12897" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- customerRegistration -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TC_001_CustomerRegistration@2445445a]" started-at="2026-12-18T19:04:07 IST" name="teardown" finished-at="2026-12-18T19:04:07 IST" duration-ms="544" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.TC_001_CustomerRegistration -->
+      <class name="testCases.TC_002_Login">
+        <test-method is-config="true" signature="openApp(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_002_Login@7502291e]" started-at="2026-12-18T19:04:07 IST" name="openApp" finished-at="2026-12-18T19:04:12 IST" duration-ms="4212" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApp -->
+        <test-method signature="customerLogin()[pri:0, instance:testCases.TC_002_Login@7502291e]" started-at="2026-12-18T19:04:12 IST" name="customerLogin" finished-at="2026-12-18T19:04:15 IST" duration-ms="3012" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- customerLogin -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TC_002_Login@7502291e]" started-at="2026-12-18T19:04:15 IST" name="teardown" finished-at="2026-12-18T19:04:18 IST" duration-ms="3848" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.TC_002_Login -->
+    </test> <!-- EdgeTest -->
+  </suite> <!-- Suite -->
+</testng-results>

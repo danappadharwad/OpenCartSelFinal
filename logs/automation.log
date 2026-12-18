@@ -1,0 +1,136 @@
+18:14:58.488 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DANAPP~1\AppData\Local\Temp\testng-eclipse--1748291560\testng-customsuite.xml"
+18:14:58.680 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:14:58.682 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+18:14:58.683 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:14:58.683 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:14:58.684 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:14:58.684 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:14:58.684 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:14:58.684 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:14:58.689 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+18:14:58.695 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+18:14:58.696 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:14:58.696 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:14:58.696 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:14:58.696 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:14:58.697 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:14:58.697 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:14:58.698 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:14:58.698 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:14:58.698 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:14:58.698 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:14:58.700 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:14:58.700 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:14:58.700 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:14:58.700 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:14:58.701 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+18:14:58.701 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:14:58.702 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:14:58.702 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:14:58.703 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:14:58.703 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:14:58.708 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Danappa Dharwad\AppData\Local\Temp\testng-eclipse--1748291560\testng-customsuite.xml
+
+18:14:58.721 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 2 ms.
+18:15:01.166 [main] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:15:09.865 [main] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:15:11.449 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@2571066a: 51 ms
+18:15:11.451 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@677b8e13: 2 ms
+18:15:11.459 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@3a627c80: 8 ms
+18:15:11.465 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@444548a0: 6 ms
+18:15:11.470 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@31ddd4a4: 5 ms
+18:15:11.470 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@1a5f7e7c: 0 ms
+18:18:46.434 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml"
+18:18:46.779 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml
+
+18:18:50.095 [main] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:18:53.812 [main] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:19:30.028 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml"
+18:19:30.338 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml
+
+18:19:33.827 [main] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:19:38.441 [main] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:23:56.645 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml"
+18:23:56.937 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml
+
+18:24:00.396 [main] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:24:05.805 [main] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:24:35.592 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml"
+18:24:35.908 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml
+
+18:24:41.972 [main] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:24:45.760 [main] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:26:01.781 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml"
+18:26:02.096 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml
+
+18:26:05.788 [main] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:26:10.118 [main] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:26:25.237 [main] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:26:28.844 [main] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:27:00.871 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml"
+18:27:01.217 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml
+
+18:27:04.880 [TestNG-tests-1] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:27:05.149 [TestNG-tests-2] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:27:10.884 [TestNG-tests-1] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:27:10.994 [TestNG-tests-2] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:31:20.890 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml"
+18:31:24.905 [TestNG-tests-1] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:31:24.905 [TestNG-tests-2] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:31:33.918 [TestNG-tests-2] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:31:34.665 [TestNG-tests-1] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:34:54.987 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml"
+18:34:59.001 [TestNG-tests-1] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:34:59.027 [TestNG-tests-2] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:35:13.127 [TestNG-tests-1] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:35:13.654 [TestNG-tests-2] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:36:13.694 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml"
+18:36:17.828 [TestNG-tests-1] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:36:18.746 [TestNG-tests-2] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:36:27.234 [TestNG-tests-1] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:36:28.708 [TestNG-tests-2] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:37:39.684 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml"
+18:37:44.138 [TestNG-tests-1] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:37:46.194 [TestNG-tests-2] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:37:53.254 [TestNG-tests-1] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:37:54.620 [TestNG-tests-2] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:44:13.514 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml"
+18:44:13.789 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml
+
+18:44:18.248 [TestNG-tests-2] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:44:18.427 [TestNG-tests-1] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:44:25.968 [TestNG-tests-2] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:44:26.333 [TestNG-tests-1] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:58:16.000 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml"
+18:58:16.315 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml
+
+18:58:20.642 [TestNG-tests-1] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:58:20.973 [TestNG-tests-2] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+18:58:26.768 [TestNG-tests-1] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:58:26.916 [TestNG-tests-2] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+18:59:42.225 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml"
+18:59:42.552 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml
+
+19:03:48.078 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml"
+19:03:48.402 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml
+
+19:03:54.386 [TestNG-tests-2] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+19:03:57.970 [TestNG-tests-1] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+19:04:07.270 [TestNG-tests-2] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+19:04:08.912 [TestNG-tests-1] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+19:12:45.968 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Danappa Dharwad\eclipse-workspace\OpenCartSelFinal\testng.xml"
+19:12:54.773 [TestNG-tests-2] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+19:12:55.371 [TestNG-tests-1] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration started ***
+19:13:03.691 [TestNG-tests-2] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
+19:13:03.856 [TestNG-tests-1] INFO  testCases.TC_001_CustomerRegistration - *** TC_001 Customer registration completed ***
